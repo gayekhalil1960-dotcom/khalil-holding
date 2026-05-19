@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalil Holding - Agence Virtuelle</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icones (Optionnel mais recommandé pour le style) -->
+    <link rel="stylesheet" href="../css/style/style.css">
+    <script src="../java/java.js" defer></script>
+</head>
+<body>
+
+    <!-- Barre de Navigation -->
+    <header class="navbar">
+        <div class="logo">KHALIL <span>HOLDING</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services" class="active">Nos Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Principale / Bannière -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Votre Partenaire Immobilier & Mobilité</h1>
+            <p>Location d'appartements, de véhicules de prestige et gérance immobilière.</p>
+            <a href="#services" class="btn-main">Découvrir nos services</a>
+        </div>
+    </section>
+
+    <!-- Section Services avec Onglets -->
+    <section id="services" class="services-container">
+        <h2>Nos Services Virtuels</h2>
+        
+        <!-- Boutons de navigation des services -->
+        <div class="tabs-nav">
+            <button class="tab-btn active" data-target="appartements"><i class="fa-solid fa-building"></i> Appartements</button>
+            <button class="tab-btn" data-target="voitures"><i class="fa-solid fa-car"></i> Voitures</button>
+            <button class="tab-btn" data-target="gerance"><i class="fa-solid fa-handshake"></i> Gérance de Biens</button>
+        </div>
+
+        <!-- Contenu des Onglets -->
+        <div class="tabs-content">
+            
+            <!-- Onglet 1: Appartements -->
+            <div id="appartements" class="tab-panel active">
+                <h3>Location d'Appartements</h3>
+                <p>Trouvez le logement de vos rêves parmi notre sélection de biens de haut standing.</p>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=500&q=80');"></div>
+                        <h4>Studio Lumineux - Centre Ville</h4>
+                        <p>À partir de 450€ / nuit</p>
+                        <button class="btn-select">Réserver</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=500&q=80');"></div>
+                        <h4>Penthouse Vue Panoramique</h4>
+                        <p>À partir de 1200€ / nuit</p>
+                        <button class="btn-select">Réserver</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Onglet 2: Voitures -->
+            <div id="voitures" class="tab-panel">
+                <h3>Location de Voitures</h3>
+                <p>Roulez en toute sécurité et avec style grâce à notre flotte de véhicules récents.</p>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=500&q=80');"></div>
+                        <h4>Berline de Luxe</h4>
+                        <p>À partir de 150€ / jour</p>
+                        <button class="btn-select">Louer</button>
+                    </div>
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500&q=80');"></div>
+                        <h4>SUV Familial Confort</h4>
+                        <p>À partir de 90€ / jour</p>
+                        <button class="btn-select">Louer</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Onglet 3: Gérance -->
+            <div id="gerance" class="tab-panel">
+                <h3>Gérance de Biens</h3>
+                <p>Confiez-nous la gestion de vos propriétés en toute sérénité. Nous nous occupons de tout.</p>
+                <div class="gerance-info">
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Recherche et sélection des locataires</li>
+                        <li><i class="fa-solid fa-check"></i> Encaissement et suivi des loyers</li>
+                        <li><i class="fa-solid fa-check"></i> Maintenance et entretien 24/7</li>
+                    </ul>
+                    <button class="btn-main">Demander un devis de gestion</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Khalil Holding. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Lien vers le fichier JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
